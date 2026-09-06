@@ -1,4 +1,4 @@
-﻿# Sistem Informasi Produksi dan Keuangan Terintegrasi (operasional-bawang)
+# Sistem Informasi Produksi dan Keuangan Terintegrasi (operasional-bawang)
 ### UD. Sumber Bawang Timur
 
 ![Laravel 12](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -148,21 +148,3 @@ Gunakan kredensial berikut untuk masuk ke dalam sistem setelah melakukan proses 
 ## 📄 Lisensi
 
 Sistem Informasi Produksi dan Keuangan Terintegrasi UD. Sumber Bawang Timur dikembangkan secara hak milik (*Proprietary*) untuk operasional internal usaha.
-
-
-## Donasi
-
-Jika project ini bermanfaat, Anda dapat mendukung pengembangan selanjutnya melalui donasi:
-
-<div align="center">
-
-<img src="public/assets/qris.png" alt="QRIS" width="250" />
-
-**Scan QRIS di atas untuk berdonasi**
-
-Setiap donasi akan digunakan untuk:
-- Pengembangan fitur baru
-- Perbaikan bug & maintenance
-- Infrastruktur server
-
-</div>
