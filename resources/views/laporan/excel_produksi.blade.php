@@ -7,7 +7,7 @@
             <th colspan="7" style="text-align: center;">Dicetak pada: {{ date('d/m/Y H:i') }}</th>
         </tr>
         <tr></tr>
-        <tr style="background-color: #1B6B3A; color: #ffffff;">
+        <tr style="background-color: #8E2B44; color: #ffffff;">
             <th>Tanggal</th>
             <th>Kode Produksi</th>
             <th>Nama Produk</th>
