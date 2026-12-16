@@ -60,7 +60,7 @@ const SwalHelper = {
             title: 'Konfirmasi Verifikasi',
             text: 'Data yang telah diverifikasi tidak dapat diubah oleh karyawan. Lanjutkan?',
             showCancelButton: true,
-            confirmButtonColor: '#1B6B3A',
+            confirmButtonColor: '#8E2B44',
             cancelButtonColor: '#6c757d',
             confirmButtonText: '<i class="fas fa-check-circle me-1"></i> Ya, Verifikasi',
             cancelButtonText: 'Batal',
