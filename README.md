@@ -69,7 +69,7 @@
 ## 🎨 Design System & UI/UX
 
 Sistem ini menganut filosofi **Simpel, Fungsional, dan Konsisten**:
-- **Palet Warna Agribisnis**: Dominasi Hijau Tua (`#1B6B3A`) merepresentasikan kesegaran produk pertanian, dipadu aksen Amber (`#F59E0B`).
+- **Palet Warna Rose/Burgundy**: Dominasi Rose Tua (`#8E2B44`) dan Burgundy Gelap (`#4B0F1E`) dari tema warna baru, dipadu aksen Pink Muda (`#B23C59`).
 - **Tipografi Modern**: Memadukan font *Plus Jakarta Sans* untuk keterbacaan antarmuka dan *JetBrains Mono* untuk nominal angka serta kode batch.
 - **Feedback Interaktif**: Konfirmasi aksi vital (Hapus, Verifikasi) dikelola secara halus menggunakan animasi **SweetAlert2**.
 - **Responsif Total**: Dukungan penuh *Mobile-First Bootstrap 5* sehingga karyawan bisa menginput data langsung dari HP di area gudang.
