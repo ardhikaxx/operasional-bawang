@@ -1,12 +1,16 @@
 :root {
-    /* Warna Utama — Hijau Tua */
-    --color-primary:        #1B6B3A;
-    --color-primary-dark:   #144F2C;
-    --color-primary-light:  #D4EDDA;
+    /* Warna Utama — Rose/Burgundy dari gambar tema */
+    --color-primary:        #8E2B44;
+    --color-primary-dark:   #4B0F1E;
+    --color-primary-light:  #F7D6DC;
 
-    /* Warna Aksen */
-    --color-accent:         #F59E0B;
-    --color-accent-dark:    #D97706;
+    /* Warna Aksen — gradasi dari gambar */
+    --color-accent:         #B23C59;
+    --color-accent-dark:    #6D1D32;
+
+    /* Warna gradasi tambahan dari gambar */
+    --color-rose-mid:       #CC5671;
+    --color-rose-light:     #E07A94;
 
     /* Warna Status */
     --color-success:        #198754;
@@ -15,9 +19,9 @@
     --color-info:           #6C757D;
 
     /* Warna Netral */
-    --color-sidebar-bg:     #132A1E;
+    --color-sidebar-bg:     #4B0F1E;
     --color-sidebar-text:   #B2BABB;
-    --color-sidebar-active: #1B6B3A;
+    --color-sidebar-active: #8E2B44;
     --color-body-bg:        #F4F6F9;
     --color-card-bg:        #FFFFFF;
     --color-border:         #DEE2E6;
@@ -49,20 +53,20 @@
     /* Shadow */
     --shadow-card:   0 1px 4px rgba(0,0,0,.08), 0 2px 8px rgba(0,0,0,.04);
     --shadow-modal:  0 8px 32px rgba(0,0,0,.18);
-    --shadow-btn:    0 2px 4px rgba(27,107,58,.25);
+    --shadow-btn:    0 2px 4px rgba(75,15,30,.25);
 
     /* =========================================================
        OVERRIDE BOOTSTRAP 5 PRIMARY CSS VARIABLES & THEME
        ========================================================= */
     --bs-primary:               var(--color-primary);
-    --bs-primary-rgb:           27, 107, 58;
+    --bs-primary-rgb:           142, 43, 68;
     --bs-primary-bg-subtle:     var(--color-primary-light);
-    --bs-primary-border-subtle: #b1d8c1;
+    --bs-primary-border-subtle: #d8a8b8;
     --bs-primary-text-emphasized: var(--color-primary-dark);
     --bs-link-color:            var(--color-primary);
-    --bs-link-color-rgb:        27, 107, 58;
+    --bs-link-color-rgb:        142, 43, 68;
     --bs-link-hover-color:      var(--color-primary-dark);
-    --bs-link-hover-color-rgb:  20, 79, 44;
+    --bs-link-hover-color-rgb:  75, 15, 30;
 }
 
 body {
@@ -102,10 +106,10 @@ body {
     --bs-btn-hover-color: #fff;
     --bs-btn-hover-bg: var(--color-primary-dark);
     --bs-btn-hover-border-color: var(--color-primary-dark);
-    --bs-btn-focus-shadow-rgb: 27, 107, 58;
+    --bs-btn-focus-shadow-rgb: 142, 43, 68;
     --bs-btn-active-color: #fff;
     --bs-btn-active-bg: var(--color-primary-dark);
-    --bs-btn-active-border-color: #0f3d22;
+    --bs-btn-active-border-color: #2a0a12;
     --bs-btn-disabled-bg: var(--color-primary);
     --bs-btn-disabled-border-color: var(--color-primary);
     background-color: var(--color-primary) !important;
@@ -126,7 +130,7 @@ body {
     --bs-btn-hover-color: #fff;
     --bs-btn-hover-bg: var(--color-primary);
     --bs-btn-hover-border-color: var(--color-primary);
-    --bs-btn-focus-shadow-rgb: 27, 107, 58;
+    --bs-btn-focus-shadow-rgb: 142, 43, 68;
     --bs-btn-active-color: #fff;
     --bs-btn-active-bg: var(--color-primary);
     --bs-btn-active-border-color: var(--color-primary);
@@ -149,7 +153,7 @@ body {
 .alert-primary {
     background-color: var(--color-primary-light) !important;
     color: var(--color-primary-dark) !important;
-    border-color: #b1d8c1 !important;
+    border-color: #d8a8b8 !important;
 }
 
 /* Progress Bars */
@@ -173,16 +177,16 @@ body {
 
 /* Forms & Focus Rings */
 .form-control:focus, .form-select:focus {
-    border-color: #8dae99 !important;
-    box-shadow: 0 0 0 0.25rem rgba(27, 107, 58, 0.25) !important;
+    border-color: #b37a8c !important;
+    box-shadow: 0 0 0 0.25rem rgba(142, 43, 68, 0.25) !important;
 }
 .form-check-input:checked {
     background-color: var(--color-primary) !important;
     border-color: var(--color-primary) !important;
 }
 .form-check-input:focus {
-    border-color: #8dae99 !important;
-    box-shadow: 0 0 0 0.25rem rgba(27, 107, 58, 0.25) !important;
+    border-color: #b37a8c !important;
+    box-shadow: 0 0 0 0.25rem rgba(142, 43, 68, 0.25) !important;
 }
 
 /* Navs & Tabs */
@@ -193,7 +197,7 @@ body {
 
 /* Dropdowns & List Groups */
 .dropdown-item:hover, .dropdown-item:focus, .dropdown-item.active, .dropdown-item:active {
-    background-color: rgba(27, 94, 32, 0.15) !important;
+    background-color: rgba(142, 43, 68, 0.15) !important;
     color: #000000 !important;
 }
 .dropdown-item:hover .text-dark, .dropdown-item:focus .text-dark, .dropdown-item:active .text-dark, .dropdown-item.active .text-dark,
@@ -214,7 +218,7 @@ body {
 .sidebar {
     width: 260px;
     height: 100vh;
-    background: linear-gradient(180deg, #132A1E 0%, #0D1E15 100%);
+    background: linear-gradient(180deg, #4B0F1E 0%, #2A0811 100%);
     position: fixed;
     top: 0; left: 0; bottom: 0;
     z-index: 1040;
@@ -333,9 +337,9 @@ body {
 
 .sidebar .nav-link.active {
     color: #ffffff;
-    background: linear-gradient(135deg, var(--color-primary) 0%, #198754 100%);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
     font-weight: 600;
-    box-shadow: 0 4px 12px rgba(27, 107, 58, 0.4);
+    box-shadow: 0 4px 12px rgba(75, 15, 30, 0.4);
 }
 
 .sidebar .nav-link.active::before {
@@ -480,7 +484,7 @@ footer.footer {
     transition: background-color .1s ease;
 }
 .table-custom tbody tr:hover {
-    background-color: rgba(27,107,58,.04);
+    background-color: rgba(142, 43, 68, 0.04);
 }
 .table-custom td, .table-custom th {
     vertical-align: middle;
