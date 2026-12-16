@@ -226,12 +226,12 @@ function renderDashboardCharts() {
                     {
                         label: 'Produksi Bersih',
                         data: {!! json_encode($grafikProduksi->pluck('bersih')) !!},
-                        borderColor: '#1B6B3A',
-                        backgroundColor: 'rgba(27, 107, 58, 0.15)',
+                        borderColor: '#8E2B44',
+                        backgroundColor: 'rgba(142, 43, 68, 0.15)',
                         borderWidth: 2.5,
                         fill: true,
                         tension: 0.3,
-                        pointBackgroundColor: '#1B6B3A'
+                        pointBackgroundColor: '#8E2B44'
                     },
                     {
                         label: 'Barang Gagal (Sortiran)',
@@ -275,7 +275,7 @@ function renderDashboardCharts() {
                 labels: {!! json_encode($grafikPengeluaran->map(fn($g) => $g->kategori->nama_kategori ?? 'Lainnya')) !!},
                 datasets: [{
                     data: {!! json_encode($grafikPengeluaran->pluck('total')) !!},
-                    backgroundColor: ['#1B6B3A', '#F59E0B', '#DC3545', '#0DCAF0', '#6C757D', '#6610f2'],
+                    backgroundColor: ['#8E2B44', '#B23C59', '#DC3545', '#0DCAF0', '#6C757D', '#6D1D32'],
                     borderWidth: 1
                 }]
             },
@@ -308,7 +308,7 @@ function renderDashboardCharts() {
                     {
                         label: 'Estimasi Valuasi Produksi',
                         data: {!! json_encode($grafikKeuangan->pluck('pemasukan')) !!},
-                        backgroundColor: '#1B6B3A',
+                        backgroundColor: '#8E2B44',
                         borderRadius: 4
                     },
                     {
