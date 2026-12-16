@@ -7,7 +7,7 @@
             <th colspan="7" style="text-align: center;">Per Tanggal: {{ date('d/m/Y H:i') }}</th>
         </tr>
         <tr></tr>
-        <tr style="background-color: #1B6B3A; color: #ffffff;">
+        <tr style="background-color: #8E2B44; color: #ffffff;">
             <th>No</th>
             <th>Kode Produk</th>
             <th>Nama Produk</th>
