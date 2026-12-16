@@ -21,10 +21,10 @@ Sistem ini dirancang untuk digunakan oleh karyawan lapangan dan owner UMKM. Prin
 ### 2.1 Palet Warna
 
 ```css
-/* Warna Utama — Hijau Tua (identik dengan produk pertanian/agribisnis) */
---color-primary:        #1B6B3A;   /* Hijau tua — tombol utama, sidebar aktif, badge */
---color-primary-dark:   #144F2C;   /* Hover state tombol primary */
---color-primary-light:  #D4EDDA;   /* Background card info, badge success ringan */
+/* Warna Utama — Rose/Burgundy dari gambar tema */
+--color-primary:        #8E2B44;   /* Rose tua — tombol utama, sidebar aktif, badge */
+--color-primary-dark:   #4B0F1E;   /* Burgundy sangat gelap — hover state tombol primary */
+--color-primary-light:  #F7D6DC;   /* Pink pastel — Background card info, badge success ringan */
 
 /* Warna Aksen */
 --color-accent:         #F59E0B;   /* Kuning amber — highlight, icon warning, badge pending */
@@ -39,7 +39,7 @@ Sistem ini dirancang untuk digunakan oleh karyawan lapangan dan owner UMKM. Prin
 /* Warna Netral */
 --color-sidebar-bg:     #1B2631;   /* Sidebar gelap */
 --color-sidebar-text:   #B2BABB;   /* Teks menu sidebar */
---color-sidebar-active: #1B6B3A;   /* Menu aktif sidebar */
+--color-sidebar-active: #8E2B44;   /* Menu aktif sidebar */
 --color-body-bg:        #F4F6F9;   /* Background halaman utama */
 --color-card-bg:        #FFFFFF;   /* Background card/panel */
 --color-border:         #DEE2E6;   /* Border tabel, input, card */
@@ -185,7 +185,7 @@ Sistem ini dirancang untuk digunakan oleh karyawan lapangan dan owner UMKM. Prin
 ```
 
 **Detail:**
-- Background: gradient halus `#1B6B3A` → `#144F2C` atau background foto gudang/produksi dengan overlay gelap
+- Background: gradient halus `#8E2B44` → `#4B0F1E` atau background foto gudang/produksi dengan overlay gelap
 - Card login: `bg-white`, `border-radius: 16px`, `box-shadow: var(--shadow-modal)`
 - Tombol Masuk: `btn-primary` warna `--color-primary`, full-width, font-weight 600
 - Ikon mata untuk toggle password visibility
