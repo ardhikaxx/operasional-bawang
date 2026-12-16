@@ -5,10 +5,10 @@
     <title>Laporan Stok Gudang UD. SBT</title>
     <style>
         body { font-family: sans-serif; font-size: 12px; color: #333; }
-        .header { text-align: center; margin-bottom: 20px; border-bottom: 2px solid #1B6B3A; padding-bottom: 10px; }
-        .header h1 { margin: 0; color: #1B6B3A; font-size: 18px; }
+        .header { text-align: center; margin-bottom: 20px; border-bottom: 2px solid #8E2B44; padding-bottom: 10px; }
+        .header h1 { margin: 0; color: #8E2B44; font-size: 18px; }
         .table { width: 100%; border-collapse: collapse; margin-top: 15px; }
-        .table th { background: #1B6B3A; color: #fff; padding: 6px 8px; font-size: 11px; text-align: left; }
+        .table th { background: #8E2B44; color: #fff; padding: 6px 8px; font-size: 11px; text-align: left; }
         .table td { padding: 6px 8px; border-bottom: 1px solid #ddd; font-size: 11px; }
         .text-right { text-align: right; }
         .text-danger { color: #dc3545; font-weight: bold; }
